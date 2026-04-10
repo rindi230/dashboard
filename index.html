@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>User Dashboard</h1>
+    </header>
+
+    <main class="container">
+        <section class="card add-user-section">
+            <h3>Shto një Përdorues të Ri</h3>
+            <div class="input-group">
+                <input type="text" id="userName" placeholder="Shkruaj emrin e plotë...">
+                <button id="addUserBtn">Add User</button>
+            </div>
+        </section>
+
+        <section class="card user-list-section">
+            <h3>Lista e Përdoruesve</h3>
+            <ul id="userList">
+                <li>
+                    <span>Filan Fisteku</span>
+                    <span class="status active">Aktiv</span>
+                </li>
+                <li>
+                    <span>Ana Kodra</span>
+                    <span class="status active">Aktiv</span>
+                </li>
+                <li>
+                    <span>Berti Malaj</span>
+                    <span class="status inactive">Jo Aktiv</span>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+</body>
+</html>
